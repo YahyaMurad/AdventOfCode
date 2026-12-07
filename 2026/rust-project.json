@@ -1,0 +1,12 @@
+{
+  "sysroot": "/home/solidhelium/.rustup/toolchains/1.100.0-x86_64-unknown-linux-gnu",
+  "crates": [
+    { "root_module": "Day 1: Dusty Shed/solution.rs", "edition": "2024", "deps": [], "is_workspace_member": true },
+    { "root_module": "Day 2: Fulminating Farmland/solution.rs", "edition": "2024", "deps": [], "is_workspace_member": true },
+    { "root_module": "Day 3: Foggy Forest/solution.rs", "edition": "2024", "deps": [], "is_workspace_member": true },
+    { "root_module": "Day 4: Perilous Pier/solution.rs", "edition": "2024", "deps": [], "is_workspace_member": true },
+    { "root_module": "Day 5: Rhythmic Factory/solution.rs", "edition": "2024", "deps": [], "is_workspace_member": true },
+    { "root_module": "Day 6: Obscured Airfield/solution.rs", "edition": "2024", "deps": [], "is_workspace_member": true },
+    { "root_module": "Day 7: Lava Flows/solution.rs", "edition": "2024", "deps": [], "is_workspace_member": true }
+  ]
+}
